@@ -21,7 +21,9 @@ Flutter ile geliştirdiğim, liderlik tablolu Android sayı tahmin oyunu. Proje 
 - Oyun sonunda kullanıcı adı yazılarak Çevrimiçi Liderlik Tablosuna eklenir.
 
 ## Ekran görüntüleri
-[EKRAN GÖRÜNTÜLERİNİ EKLE]
+<img width="640" height="1336" alt="WhatsApp Image 2026-12-24 at 21 33 46" src="https://github.com/user-attachments/assets/a079014b-5f65-4b5d-aee5-4ea5a4aed339" />
+<img width="640" height="1343" alt="WhatsApp Image 2026-12-24 at 21 33 46 (1)" src="https://github.com/user-attachments/assets/b7405ef7-405a-4d5e-8478-83618a625e26" />
+<img width="640" height="1332" alt="WhatsApp Image 2026-12-24 at 21 33 46 (2)" src="https://github.com/user-attachments/assets/58c37f6f-4c1e-4150-9537-4e47b33b0ea7" />
 
 ## Yol haritası
 - Ses efektleri
